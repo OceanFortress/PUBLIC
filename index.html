@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ocean Peace — Support</title>
+  <title>OceanFortress — App Support &amp; Privacy</title>
   <style>
     :root {
       --bg-top: #07284a;
@@ -21,97 +21,77 @@
       color: var(--ink);
       background: linear-gradient(160deg, var(--bg-top) 0%, var(--bg-bot) 100%);
       min-height: 100vh;
-      line-height: 1.65;
+      line-height: 1.6;
     }
     .wrap {
-      max-width: 760px;
+      max-width: 720px;
       margin: 0 auto;
-      padding: 40px 20px 64px;
+      padding: 48px 20px 64px;
     }
-    .hero {
-      display: flex;
-      align-items: center;
-      gap: 20px;
+    header {
       color: #fff;
       margin-bottom: 28px;
     }
-    .hero img {
-      width: 84px;
-      height: 84px;
-      border-radius: 20px;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
-      flex-shrink: 0;
-    }
-    .hero h1 {
-      margin: 0 0 4px;
+    header h1 {
+      margin: 0 0 6px;
       font-size: 2rem;
       letter-spacing: -0.02em;
     }
-    .hero p {
+    header p {
       margin: 0;
-      color: rgba(255, 255, 255, 0.85);
-      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.84);
     }
-    nav {
-      display: flex;
-      gap: 12px;
-      margin-bottom: 24px;
-      flex-wrap: wrap;
-    }
-    nav a {
-      text-decoration: none;
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      color: #fff;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-    }
-    nav a.active {
-      background: #fff;
-      color: var(--bg-top);
-    }
-    .card {
+    .app-card {
       background: var(--card);
       border-radius: 20px;
-      padding: 32px 28px;
+      padding: 24px;
       box-shadow: 0 18px 48px rgba(0, 0, 0, 0.24);
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
     }
-    h2 {
-      margin: 26px 0 10px;
-      font-size: 1.25rem;
+    .app-card img {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+      flex-shrink: 0;
+    }
+    .app-info {
+      flex: 1;
+      min-width: 200px;
+    }
+    .app-info h2 {
+      margin: 0 0 4px;
+      font-size: 1.3rem;
       color: var(--bg-top);
     }
-    h2:first-child { margin-top: 0; }
-    p, li { color: var(--ink); }
-    .muted { color: var(--muted); }
-    .contact-box {
-      background: #eef7fc;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 20px;
-      margin: 18px 0;
+    .app-info p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
     }
-    .contact-box a {
-      color: var(--accent);
-      font-weight: 700;
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .links a {
       text-decoration: none;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
     }
-    .faq-item {
-      border-top: 1px solid var(--border);
-      padding-top: 14px;
-      margin-top: 14px;
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
     }
-    .faq-item:first-of-type {
-      border-top: none;
-      padding-top: 0;
-      margin-top: 8px;
-    }
-    .faq-item strong {
-      display: block;
-      margin-bottom: 4px;
+    .btn-secondary {
+      background: #eef7fc;
       color: var(--bg-top);
+      border: 1px solid var(--border);
     }
     footer {
       text-align: center;
@@ -119,61 +99,29 @@
       color: rgba(255, 255, 255, 0.78);
       font-size: 0.88rem;
     }
-    footer a { color: #fff; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="hero">
-      <img src="icon.png" alt="Ocean Peace App Icon" />
-      <div>
-        <h1>Ocean Peace</h1>
-        <p>Support &amp; Help Center</p>
-      </div>
+    <header>
+      <h1>App Support &amp; Privacy</h1>
+      <p>Select an app below for help, FAQs, and privacy policies.</p>
     </header>
 
-    <nav>
-      <a href="index.html" class="active">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-
-    <main class="card">
-      <h2>Contact Support</h2>
-      <p>Have a question, found a bug, or want to share feedback about <strong>Ocean Peace</strong>? We're happy to help.</p>
-
-      <div class="contact-box">
-        <div><strong>Email:</strong> <a href="mailto:oceanislandfortress@gmail.com">oceanislandfortress@gmail.com</a></div>
-        <div class="muted" style="margin-top: 6px; font-size: 0.92rem;">When reporting an issue, please include your iPhone model and iOS version so we can assist you faster.</div>
+    <main class="app-card">
+      <img src="ocean-peace/icon.png" alt="Ocean Peace App Icon" />
+      <div class="app-info">
+        <h2>Ocean Peace</h2>
+        <p>Protect your whale pod, fortify coastal defenses, and build a thriving island sanctuary.</p>
+        <div class="links">
+          <a class="btn-primary" href="ocean-peace/">Support</a>
+          <a class="btn-secondary" href="ocean-peace/privacy.html">Privacy Policy</a>
+        </div>
       </div>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <div class="faq-item">
-        <strong>How do I protect my whales and earn Gold?</strong>
-        <p>Tap approaching sharks and King Sharks directly in the ocean to stop them and earn Gold, and upgrade your 12 coastal defense towers to automatically guard the shoreline.</p>
-      </div>
-
-      <div class="faq-item">
-        <strong>Does Ocean Peace work offline?</strong>
-        <p>Yes. Ocean Peace is 100% playable offline with no ads, no accounts, and no internet connection required.</p>
-      </div>
-
-      <div class="faq-item">
-        <strong>Where is my game progress saved?</strong>
-        <p>Your progress and settings are stored locally on your iPhone and persist automatically across app updates. Deleting the app removes local game data, or you can selectively reset data inside the app.</p>
-      </div>
-
-      <div class="faq-item">
-        <strong>How do I switch island themes?</strong>
-        <p>Use the theme switcher bar at the bottom of the screen to switch anytime between Clear Bay, Tropical, and Autumn Keep.</p>
-      </div>
-
-      <h2>Privacy</h2>
-      <p>Ocean Peace collects zero personal data and includes no third-party tracking or advertising SDKs. Read our full <a href="privacy.html" style="color: var(--accent); font-weight: 600;">Privacy Policy</a>.</p>
     </main>
 
     <footer>
-      &copy; 2026 Ocean Peace &middot; <a href="privacy.html">Privacy Policy</a>
+      &copy; 2026 OceanFortress
     </footer>
   </div>
 </body>
