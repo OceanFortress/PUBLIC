@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomato Bowl — Support</title>
+  <style>
+    :root {
+      --bg-top: #9e1b18;
+      --bg-bot: #d94a24;
+      --card: rgba(255, 255, 255, 0.97);
+      --ink: #241310;
+      --muted: #664943;
+      --accent: #c92a22;
+      --border: #f3ddd6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(160deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: #fff;
+      margin-bottom: 28px;
+    }
+    .hero img {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+    }
+    .hero h1 {
+      margin: 0 0 4px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.02rem;
+    }
+    nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    nav a.active {
+      background: #fff;
+      color: var(--bg-top);
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.24);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.25rem;
+      color: var(--bg-top);
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--ink); }
+    .muted { color: var(--muted); }
+    .contact-box {
+      background: #fff5f2;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    .contact-box a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 14px;
+    }
+    .faq-item:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 8px;
+    }
+    .faq-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--bg-top);
+    }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.88rem;
+    }
+    footer a { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img src="icon.png" alt="Tomato Bowl App Icon" />
+      <div>
+        <h1>Tomato Bowl</h1>
+        <p>Support &amp; Help Center</p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html" class="active">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="../">All Apps</a>
+    </nav>
+
+    <main class="card">
+      <h2>Contact Support</h2>
+      <p>Have a question, found a bug, or want to share feedback about <strong>Tomato Bowl</strong>? We're happy to help.</p>
+
+      <div class="contact-box">
+        <div><strong>Email:</strong> <a href="mailto:oceanislandfortress@gmail.com">oceanislandfortress@gmail.com</a></div>
+        <div class="muted" style="margin-top: 6px; font-size: 0.92rem;">When reporting an issue, please include your iPhone or iPad model and iOS/iPadOS version so we can assist you faster.</div>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <strong>How do I roll, curve, and rally the tomato?</strong>
+        <p>Touch anywhere along the lane to position your tomato, then swipe upward to roll! Swiping faster increases speed, angling your swipe sets direction, and bending your finger adds curve hook. When a kid with a sneaker badge kicks the tomato back toward your goal, swipe upward on the incoming tomato to bounce it right back into a rally.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>How is each round won?</strong>
+        <p>Each round is a race to 20 points: your Tomato earns +1 point for every kid stained &amp; exiting, and the Kids earn +1 point for every kick-back. A 20–20 finish is a tie—and if a kicked tomato makes it all the way into your goal net, the Kids win the round immediately and the scoring kid stacks a golden crown! Difficulty gradually ramps up each new round.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>Does Tomato Bowl work offline?</strong>
+        <p>Yes. Tomato Bowl is 100% playable offline on iPhone and iPad with no ads, no accounts, no in-app purchases, and no internet connection required.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>Where are my saved games stored?</strong>
+        <p>Your saved games, match records, and kids' stacked crowns are stored strictly on your device. You can start a New Game, continue any saved game, or delete a saved game directly from the game picker screen.</p>
+      </div>
+
+      <h2>Privacy</h2>
+      <p>Tomato Bowl collects zero personal data and includes no third-party tracking or advertising SDKs. Read our full <a href="privacy.html" style="color: var(--accent); font-weight: 600;">Privacy Policy</a>.</p>
+    </main>
+
+    <footer>
+      &copy; 2026 Tomato Bowl &middot; <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
